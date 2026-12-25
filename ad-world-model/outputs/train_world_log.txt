@@ -1,0 +1,44 @@
+[ae] ep01 train 0.1383 val 0.0190 (30.5s) *
+[ae] ep02 train 0.0134 val 0.0095 (13.8s) *
+[ae] ep03 train 0.0071 val 0.0054 (13.9s) *
+[ae] ep04 train 0.0044 val 0.0037 (13.9s) *
+[ae] ep05 train 0.0031 val 0.0030 (14.0s) *
+[ae] ep06 train 0.0025 val 0.0025 (13.9s) *
+[ae] ep07 train 0.0021 val 0.0021 (14.1s) *
+[ae] ep08 train 0.0023 val 0.0022 (14.1s)
+[ae] ep09 train 0.0016 val 0.0017 (14.0s) *
+[ae] ep10 train 0.0013 val 0.0014 (14.1s) *
+[ae] ep11 train 0.0012 val 0.0014 (14.0s) *
+[ae] ep12 train 0.0011 val 0.0013 (13.7s) *
+[ae] ep13 train 0.0010 val 0.0013 (14.1s) *
+[ae] ep14 train 0.0009 val 0.0011 (13.1s) *
+[ae] ep15 train 0.0008 val 0.0011 (12.6s)
+[ae] ep16 train 0.0007 val 0.0010 (12.2s) *
+[ae] ep17 train 0.0006 val 0.0009 (10.5s) *
+[ae] ep18 train 0.0006 val 0.0009 (11.9s) *
+[ae] ep19 train 0.0006 val 0.0009 (10.7s) *
+[ae] ep20 train 0.0005 val 0.0009 (11.8s) *
+[ae] ep21 train 0.0005 val 0.0008 (10.9s) *
+[ae] ep22 train 0.0005 val 0.0008 (11.2s) *
+[ae] ep23 train 0.0005 val 0.0008 (11.2s) *
+[ae] ep24 train 0.0004 val 0.0008 (11.8s) *
+[ae] ep25 train 0.0004 val 0.0008 (11.3s) *
+[ae] best val loss 0.0008
+[latents] train: {'windows': 7360, 'shape': [12, 64], 'latent_std': 1.4130198955535889}
+[latents] val: {'windows': 920, 'shape': [12, 64], 'latent_std': 1.402396321296692}
+[latents] test: {'windows': 920, 'shape': [12, 64], 'latent_std': 1.397236704826355}
+D:\assignment\2026-12-15-21-52-45\projects\03_ad_world_model\src\train_world.py:153: UserWarning: Using a target size (torch.Size([128, 8, 64])) that is different to the input size (torch.Size([128, 9, 64])). This will likely lead to incorrect results due to broadcasting. Please ensure they have the same size.
+  loss = F.mse_loss(pred, zf)
+Traceback (most recent call last):
+  File "D:\assignment\2026-12-15-21-52-45\projects\03_ad_world_model\src\train_world.py", line 183, in <module>
+    train_dynamics(epochs=args.dyn_epochs)
+    ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\assignment\2026-12-15-21-52-45\projects\03_ad_world_model\src\train_world.py", line 153, in train_dynamics
+    loss = F.mse_loss(pred, zf)
+  File "C:\Users\九溪\.workbuddy\binaries\python\versions\3.13.12\Lib\site-packages\torch\nn\functional.py", line 3864, in mse_loss
+    expanded_input, expanded_target = torch.broadcast_tensors(input, target)
+                                      ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^
+  File "C:\Users\九溪\.workbuddy\binaries\python\versions\3.13.12\Lib\site-packages\torch\functional.py", line 77, in broadcast_tensors
+    return _VF.broadcast_tensors(tensors)  # type: ignore[attr-defined]
+           ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^
+RuntimeError: The size of tensor a (9) must match the size of tensor b (8) at non-singleton dimension 1

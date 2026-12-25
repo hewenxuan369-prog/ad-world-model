@@ -1,0 +1,64 @@
+model=gru params=19160 device=cuda train_n=80000 val_n=5000
+[gru] ep01 mse=1.94 val_ade=0.430 val_fde=0.973 (8.7s) *
+[gru] ep02 mse=0.53 val_ade=0.266 val_fde=0.591 (7.6s) *
+[gru] ep03 mse=0.50 val_ade=0.286 val_fde=0.640 (7.6s)
+[gru] ep04 mse=0.49 val_ade=0.305 val_fde=0.679 (7.5s)
+[gru] ep05 mse=0.47 val_ade=0.283 val_fde=0.586 (8.3s)
+[gru] ep06 mse=0.39 val_ade=0.286 val_fde=0.622 (7.9s)
+[gru] ep07 mse=0.36 val_ade=0.257 val_fde=0.564 (8.0s) *
+[gru] ep08 mse=0.33 val_ade=0.287 val_fde=0.600 (7.5s)
+[gru] ep09 mse=0.30 val_ade=0.244 val_fde=0.551 (7.5s) *
+[gru] ep10 mse=0.28 val_ade=0.246 val_fde=0.575 (6.1s)
+[gru] ep11 mse=0.27 val_ade=0.248 val_fde=0.578 (5.5s)
+[gru] ep12 mse=0.26 val_ade=0.244 val_fde=0.580 (6.5s)
+[gru] ep13 mse=0.26 val_ade=0.226 val_fde=0.520 (6.5s) *
+[gru] ep14 mse=0.26 val_ade=0.244 val_fde=0.552 (6.3s)
+[gru] ep15 mse=0.25 val_ade=0.262 val_fde=0.587 (6.4s)
+[gru] ep16 mse=0.25 val_ade=0.219 val_fde=0.507 (6.4s) *
+[gru] ep17 mse=0.25 val_ade=0.234 val_fde=0.533 (6.5s)
+[gru] ep18 mse=0.25 val_ade=0.225 val_fde=0.527 (6.5s)
+[gru] ep19 mse=0.25 val_ade=0.231 val_fde=0.530 (6.3s)
+[gru] ep20 mse=0.25 val_ade=0.220 val_fde=0.507 (6.4s)
+[gru] ep21 mse=0.24 val_ade=0.232 val_fde=0.533 (6.4s)
+[gru] ep22 mse=0.24 val_ade=0.219 val_fde=0.508 (6.2s)
+[gru] ep23 mse=0.24 val_ade=0.229 val_fde=0.536 (6.4s)
+[gru] ep24 mse=0.24 val_ade=0.223 val_fde=0.514 (6.3s)
+[gru] ep25 mse=0.24 val_ade=0.223 val_fde=0.521 (6.6s)
+[gru] ep26 mse=0.24 val_ade=0.214 val_fde=0.500 (6.4s) *
+[gru] ep27 mse=0.24 val_ade=0.218 val_fde=0.511 (6.5s)
+[gru] ep28 mse=0.24 val_ade=0.217 val_fde=0.509 (6.2s)
+[gru] ep29 mse=0.24 val_ade=0.217 val_fde=0.509 (6.4s)
+[gru] ep30 mse=0.24 val_ade=0.219 val_fde=0.512 (6.4s)
+[gru] best val ADE 0.214 m -> D:\assignment\2026-12-15-21-52-45\projects\03_ad_world_model\outputs\checkpoints\traj_gru.pt
+model=transformer params=101688 device=cuda train_n=80000 val_n=5000
+[transformer] ep01 mse=0.89 val_ade=0.323 val_fde=0.643 (10.2s) *
+[transformer] ep02 mse=0.25 val_ade=0.361 val_fde=0.715 (9.1s)
+[transformer] ep03 mse=0.22 val_ade=0.228 val_fde=0.484 (7.3s) *
+[transformer] ep04 mse=0.21 val_ade=0.250 val_fde=0.482 (7.6s)
+[transformer] ep05 mse=0.19 val_ade=0.262 val_fde=0.551 (8.1s)
+[transformer] ep06 mse=0.18 val_ade=0.228 val_fde=0.499 (7.7s)
+[transformer] ep07 mse=0.17 val_ade=0.233 val_fde=0.472 (7.3s)
+[transformer] ep08 mse=0.16 val_ade=0.211 val_fde=0.491 (8.0s) *
+[transformer] ep09 mse=0.15 val_ade=0.206 val_fde=0.458 (7.3s) *
+[transformer] ep10 mse=0.14 val_ade=0.174 val_fde=0.391 (7.3s) *
+[transformer] ep11 mse=0.14 val_ade=0.238 val_fde=0.463 (9.9s)
+[transformer] ep12 mse=0.14 val_ade=0.169 val_fde=0.377 (10.1s) *
+[transformer] ep13 mse=0.13 val_ade=0.192 val_fde=0.417 (9.7s)
+[transformer] ep14 mse=0.13 val_ade=0.168 val_fde=0.371 (10.9s) *
+[transformer] ep15 mse=0.12 val_ade=0.164 val_fde=0.369 (10.7s) *
+[transformer] ep16 mse=0.12 val_ade=0.166 val_fde=0.339 (10.7s)
+[transformer] ep17 mse=0.11 val_ade=0.156 val_fde=0.349 (11.0s) *
+[transformer] ep18 mse=0.11 val_ade=0.151 val_fde=0.334 (10.9s) *
+[transformer] ep19 mse=0.11 val_ade=0.159 val_fde=0.329 (11.1s)
+[transformer] ep20 mse=0.10 val_ade=0.152 val_fde=0.335 (11.1s)
+[transformer] ep21 mse=0.10 val_ade=0.148 val_fde=0.318 (10.8s) *
+[transformer] ep22 mse=0.10 val_ade=0.128 val_fde=0.280 (11.2s) *
+[transformer] ep23 mse=0.10 val_ade=0.129 val_fde=0.280 (11.3s)
+[transformer] ep24 mse=0.10 val_ade=0.137 val_fde=0.305 (11.0s)
+[transformer] ep25 mse=0.09 val_ade=0.121 val_fde=0.265 (11.2s) *
+[transformer] ep26 mse=0.09 val_ade=0.126 val_fde=0.274 (10.8s)
+[transformer] ep27 mse=0.09 val_ade=0.124 val_fde=0.269 (10.7s)
+[transformer] ep28 mse=0.09 val_ade=0.126 val_fde=0.273 (10.8s)
+[transformer] ep29 mse=0.09 val_ade=0.121 val_fde=0.264 (11.0s) *
+[transformer] ep30 mse=0.09 val_ade=0.118 val_fde=0.257 (11.1s) *
+[transformer] best val ADE 0.118 m -> D:\assignment\2026-12-15-21-52-45\projects\03_ad_world_model\outputs\checkpoints\traj_transformer.pt

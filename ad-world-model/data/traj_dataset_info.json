@@ -1,0 +1,19 @@
+{
+  "windows": 12400,
+  "samples": 285200,
+  "samples_per_split": {
+    "train": 228160,
+    "val": 28520,
+    "test": 28520
+  },
+  "windows_per_split": {
+    "train": 9920,
+    "val": 1240,
+    "test": 1240
+  },
+  "agents_per_window": {
+    "min": 23,
+    "mean": 23.0,
+    "max": 23
+  }
+}

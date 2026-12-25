@@ -1,0 +1,8 @@
+numpy>=2.0
+pandas>=2.2
+matplotlib>=3.8
+scipy>=1.13
+torch>=2.7          # tested with 2.9.1+cu128 (RTX 50-series needs cu128 wheels)
+gymnasium>=1.0
+highway-env>=1.12
+pygame-ce>=2.5      # or pygame; headless collection uses SDL_VIDEODRIVER=dummy
